@@ -14,6 +14,5 @@ if __name__ == "__main__":
     holder_name = "Darshan P"
     policy_type = "Health"
     premium_amount = 15500
-
     print("Insurance Details\n")
     print(insurance_info(policy_id, holder_name, policy_type, premium_amount))
